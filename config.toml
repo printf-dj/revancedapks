@@ -41,8 +41,7 @@ enable-update-checks = false
 
 [Google-Photos]
 build-mode = "apk"
-patches-source = "RookieEnough/De-Vanced"
-rv-brand = "DeVanced"
+patches-source = "Akash-Sriram/morphe-google-photos"
 cli-source = "MorpheApp/morphe-cli"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/photos/"
 archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.google.android.apps.photos"
